@@ -1,0 +1,224 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+
+  background-image: url("https://preview.redd.it/dragon-ball-our-world-by-sylvain-sarrailh-3840x2160-v0-f2ndulkn4isc1.png?auto=webp&s=0e8901da90b426407b227a89d020c05065ac7086");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  overflow-x: hidden;
+}
+.container {
+  position: absolute;
+  right: 60px;
+  top: 40px;
+
+  width: 90%;
+  max-width: 700px;
+
+  padding: 0.75rem;
+  border-radius: 25px;
+
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(12px);
+
+  border: 2px solid #ff8c00;
+  box-shadow:
+    0 0 20px #ff8c00,
+    0 0 40px rgba(255, 140, 0, 0.5);
+}
+
+h1 {
+  text-align: center;
+
+  color: #ff9900;
+
+  font-size: 2.5rem;
+
+  margin-bottom: 2rem;
+
+  text-shadow:
+    3px 3px black,
+    0 0 15px gold;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+
+  margin-bottom: 2rem;
+}
+
+input {
+  flex: 1;
+
+  padding: 1rem;
+
+  border-radius: 15px;
+
+  border: 2px solid #ff8c00;
+
+  background: #111;
+
+  color: white;
+
+  font-size: 1rem;
+}
+
+input::placeholder {
+  color: #888;
+}
+
+input:focus {
+  outline: none;
+
+  box-shadow:
+    0 0 10px #ff8c00,
+    0 0 20px gold;
+}
+
+button {
+  padding: 1rem 1.5rem;
+
+  border: none;
+
+  border-radius: 15px;
+
+  background: #ff8c00;
+
+  color: black;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+
+  box-shadow:
+    0 0 10px gold,
+    0 0 20px #ff8c00;
+}
+.delete-all {
+  background: crimson;
+  color: white;
+}
+
+.delete-all:hover {
+  box-shadow: 0 0 15px red;
+}
+.filters {
+  display: flex;
+  justify-content: center;
+
+  gap: 15px;
+
+  margin-bottom: 2rem;
+}
+
+.filters button {
+  min-width: 120px;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  background: rgba(20, 20, 20, 0.9);
+
+  border: 1px solid #ff8c00;
+
+  border-radius: 18px;
+
+  padding: 1rem 1.25rem;
+
+  margin-bottom: 1rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+li:hover {
+  transform: translateX(8px);
+
+  box-shadow: 0 0 10px rgba(255, 140, 0, 0.5);
+}
+
+li span {
+  color: white;
+
+  font-size: 1.1rem;
+
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.completed span {
+  text-decoration: line-through;
+
+  opacity: 0.5;
+}
+
+.completed {
+  border-color: #4ade80;
+}
+
+.power-level {
+  margin-top: 2rem;
+
+  padding: 1.5rem;
+
+  border-radius: 20px;
+
+  background: rgba(0, 0, 0, 0.6);
+
+  border: 2px solid #ff8c00;
+
+  text-align: center;
+
+  color: #ff9900;
+}
+
+.power-level h2 {
+  margin-bottom: 10px;
+
+  font-size: 2rem;
+}
+
+.power-level p {
+  color: white;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  .filters {
+    flex-wrap: wrap;
+  }
+
+  .filters button {
+    width: 100%;
+  }
+}
